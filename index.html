@@ -1,0 +1,728 @@
+<!-- Header ATSI -->
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATSI | Asesores Técnicos en Seguridad Industrial</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="img/icon-atsi.svg" type="image/svg+xml">
+
+</head>
+
+<header class="header">
+    <div class="container header-content">
+
+        <!-- Logo -->
+        <div class="logo">
+            <img src="img/logo-atsi-color.svg" alt="ATSI Seguridad Industrial">
+        </div>
+
+        <!-- Navegación -->
+        <nav class="nav">
+            <ul class="nav-list">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#clientes">Clientes</a></li>
+                <li><a href="#normativas">Normativas y certificaciones</a></li>
+                <li><a href="#sucursales">Sucursales</a></li>
+            </ul>
+        </nav>
+
+        <!-- CTA -->
+        <a href="#contacto" class="btn-cta">Contáctanos</a>
+
+        <!-- Menú móvil -->
+        <div class="menu-toggle" id="menuToggle">
+            ☰
+        </div>
+        <div class="menu-overlay" id="menuOverlay"></div>
+
+    </div>
+</header>
+
+<body>
+    <section class="hero-carousel" id="inicio">
+
+        <div class="slide active" style="background-image: url('img/perfil.png')">
+            <div class="slide-content">
+                <h1>Protección y seguridad industrial</h1>
+                <p>Especialistas en extintores, equipos contra incendio y normativas</p>
+                <a href="#contacto" class="btn-hero">Cotiza ahora</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image: url('img/carrusel-pw2.png')">
+            <div class="slide-content">
+                <h1>Venta y recarga de extintores</h1>
+                <p>Servicio certificado y cumplimiento NOM</p>
+                <a href="#servicios" class="btn-hero">Ver servicios</a>
+            </div>
+        </div>
+
+        <div class="slide" style="background-image: url('img/carrusel-pw3.png')">
+            <div class="slide-content">
+                <h1>Kit Básico</h1>
+                <p>Lo indispensable para tu licencia de funcionamiento</p>
+                <a href="#productos" class="btn-hero">Cotiza ahora</a>
+            </div>
+        </div>
+
+        <!-- Flechas -->
+        <button class="carousel-arrow prev">‹</button>
+        <button class="carousel-arrow next">›</button>
+
+        <!-- Dots -->
+        <div class="carousel-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+
+    </section>
+
+    <!-- Nosotros -->
+
+    <section class="nosotros-bg" id="nosotros">
+        <div class="overlay"></div>
+
+        <div class="nosotros-contenido">
+            <h2>Expertos en seguridad industrial</h2>
+
+            <p>
+                En <b>ATSI</b> somos especialistas en protección contra incendios y
+                seguridad industrial. Brindamos soluciones confiables a empresas,
+                industrias y comercios, cumpliendo con las Normas Oficiales Mexicanas.
+            </p>
+
+            <p>
+                Nuestro equipo de colaboradores capacitados trabaja todos los días
+                para ayudarte a proteger a tu personal, tus instalaciones y tu operación.
+            </p>
+
+            <a href="#contacto" class="btn-cta">Conoce nuestros servicios</a>
+        </div>
+    </section>
+
+
+    <!-- Productos -->
+
+    <section class="productos" id="productos">
+
+        <h2>Nuestros productos</h2>
+        <p class="productos-intro">
+            Contamos con un amplio portafolio de productos certificados para cubrir
+            las diferentes necesidades de seguridad industrial.
+        </p>
+
+        <div class="productos-grid">
+
+            <div class="producto-card">
+                <h3>EPP</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/epp.svg" alt="EPP">
+                </div>
+                <p>Equipo de protección personal para garantizar la seguridad de tu personal.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Extintores</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/extintor.svg" alt="Extintores">
+                </div>
+                <p>Extintores certificados para distintos tipos de riesgo y aplicaciones.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Seguridad vial</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/seguridad-vial.svg" alt="Seguridad Vial">
+                </div>
+                <p>Conos, señalamientos y dispositivos para control y prevención.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Inocuidad</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/inocuidad.svg" alt="Inocuidad">
+                </div>
+                <p>Productos especializados para industrias con normas sanitarias.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Contención de derrames</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/derrames.svg" alt="Contención de derrames">
+                </div>
+                <p>Soluciones para el manejo seguro de líquidos y residuos.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Calzado</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/calzados.svg" alt="Calzado">
+                </div>
+                <p>Calzado industrial certificado para diferentes entornos laborales.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+            <div class="producto-card">
+                <h3>Protección respiratoria</h3>
+                <div class="producto-icon">
+                    <img src="img/icons/respiratoria.svg" alt="Protección respiratoria">
+                </div>
+                <p>Respiradores y filtros para ambientes con riesgo de inhalación.</p>
+                <a href="#contacto" class="btn-producto">Cotizar</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="servicios" id="servicios">
+
+        <div class="servicios-header">
+            <h2>Nuestros servicios</h2>
+            <p>
+                Brindamos soluciones integrales para proteger a tu empresa y cumplir
+                con la normativa en seguridad industrial.
+            </p>
+        </div>
+
+        <div class="cards-servicios">
+
+            <!-- Servicio 1 -->
+            <div class="card-servicio">
+                <div class="icon">
+                    <img src="img/icons/extintor-line.svg" alt="Extintores">
+                </div>
+                <h3>Venta y recarga de extintores</h3>
+                <p>
+                    Servicio profesional de venta, recarga y mantenimiento de extintores
+                    certificados conforme a la NOM.
+                </p>
+                <a href="#contacto">VER SERVICIO <span>→</span></a>
+            </div>
+
+            <!-- Servicio 2 -->
+            <div class="card-servicio">
+                <div class="icon">
+                    <img src="img/icons/seguridad.svg" alt="Seguridad Industrial">
+                </div>
+                <h3>Seguridad industrial</h3>
+                <p>
+                    Implementación de soluciones en protección, señalización y prevención
+                    de riesgos en centros de trabajo.
+                </p>
+                <a href="#contacto">VER SERVICIO <span>→</span></a>
+            </div>
+
+            <!-- Servicio 3 -->
+            <div class="card-servicio">
+                <div class="icon">
+                    <img src="img/icons/normativa.svg" alt="Normativas">
+                </div>
+                <h3>Asesoría normativa</h3>
+                <p>
+                    Te ayudamos a cumplir con las Normas Oficiales Mexicanas y auditorías
+                    en materia de seguridad.
+                </p>
+                <a href="#contacto">VER SERVICIO <span>→</span></a>
+            </div>
+
+            <!-- Servicio 4 -->
+            <div class="card-servicio">
+                <div class="icon">
+                    <img src="img/icons/capacitacion.svg" alt="Capacitación">
+                </div>
+                <h3>Capacitación</h3>
+                <p>
+                    Cursos y capacitaciones para brigadas, uso de extintores y prevención
+                    de riesgos laborales.
+                </p>
+                <a href="#contacto">VER SERVICIO <span>→</span></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="cta-equipos">
+        <div class="cta-equipos-contenido">
+            <h2>¿Te gustaría probar nuestros equipos?</h2>
+            <p>
+                Nuestro equipo de técnicos puede evaluar las condiciones de tu empresa
+                y recomendarte la mejor solución en seguridad industrial.
+            </p>
+
+            <a href="#contacto" class="btn-cta">Solicitar evaluación</a>
+        </div>
+    </section>
+
+
+    <section class="normativas" id="normativas">
+
+        <h2>Normas y certificaciones</h2>
+        <p>
+            En ATSI cumplimos con las Normas Oficiales Mexicanas y certificaciones
+            que garantizan la calidad y seguridad de nuestros productos y servicios.
+        </p>
+
+        <div class="normativas-box">
+
+            <div class="normativa-item">
+                <div class="normativa-info">
+                    <strong>NOM-002-STPS-2010</strong>
+                    <span>Prevención y protección contra incendios</span>
+                </div>
+                <a href="docs/NOM-002-STPS-2010.pdf" class="btn-download" download>
+                    Descargar
+                </a>
+            </div>
+
+            <div class="normativa-item">
+                <div class="normativa-info">
+                    <strong>NOM-026-STPS-2008</strong>
+                    <span>Colores y señales de seguridad</span>
+                </div>
+                <a href="docs/NOM-026-STPS-2008.pdf" class="btn-download" download>
+                    Descargar
+                </a>
+            </div>
+
+            <div class="normativa-item">
+                <div class="normativa-info">
+                    <strong>NOM-017-STPS-2008</strong>
+                    <span>Equipo de protección personal</span>
+                </div>
+                <a href="docs/NOM-017-STPS-2008.pdf" class="btn-download" download>
+                    Descargar
+                </a>
+            </div>
+
+            <div class="normativa-item">
+                <div class="normativa-info">
+                    <strong>NOM-154-SCFI-2005</strong>
+                    <span>Extintores contra incendio</span>
+                </div>
+                <a href="docs/NOM-154-SCFI-2005.pdf" class="btn-download" download>
+                    Descargar
+                </a>
+            </div>
+
+            <div class="normativa-item">
+                <div class="normativa-info">
+                    <strong>NOM-004-STPS-1999</strong>
+                    <span>Sistemas de protección y dispositivos de seguridad</span>
+                </div>
+                <a href="docs/NOM-004-STPS-1999.pdf" class="btn-download" download>
+                    Descargar
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="clientes" id="clientes">
+
+        <h2>Calidad ATSI Extintores</h2>
+        <p>
+            Estas son algunas empresas que confían en la calidad de los productos y
+            servicios de ATSI.
+        </p>
+
+        <!-- Slider -->
+        <div class="clientes-slider">
+            <div class="slider-track">
+
+                <div class="cliente-card">
+                    <img src="img/clientes/FEMSA_Logo.svg" alt="Cliente 1">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/cfe_logo.svg" alt="Cliente 2">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/freixenet-logo.svg" alt="Cliente 3">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Ingredion_Logo_WebUseOnly_500.png" alt="Cliente 4">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/kerry.png" alt="Cliente 5">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/logi.png" alt="Cliente 6">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/malasa-logo-1.svg" alt="Cliente 7">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Mitsubishi_motors_new_logo.svg" alt="Cliente 8">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/MSA_Safety_Logo.svg" alt="Cliente 9">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Oxxo_Logo.svg" alt="Cliente 10">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/PepsiCo_logo.svg" alt="Cliente 11">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/PPG_Logo.svg" alt="Cliente 12">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/propimex_transaparente.webp" alt="Cliente 13">
+                </div>
+
+
+                <!-- Duplicados para efecto infinito -->
+                <div class="cliente-card">
+                    <img src="img/clientes/FEMSA_Logo.svg" alt="Cliente 1">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/cfe_logo.svg" alt="Cliente 2">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/freixenet-logo.svg" alt="Cliente 3">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Ingredion_Logo_WebUseOnly_500.png" alt="Cliente 4">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/kerry.png" alt="Cliente 5">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/logi.png" alt="Cliente 6">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/malasa-logo-1.svg" alt="Cliente 7">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Mitsubishi_motors_new_logo.svg" alt="Cliente 8">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/MSA_Safety_Logo.svg" alt="Cliente 9">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/Oxxo_Logo.svg" alt="Cliente 10">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/PepsiCo_logo.svg" alt="Cliente 11">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/PPG_Logo.svg" alt="Cliente 12">
+                </div>
+
+                <div class="cliente-card">
+                    <img src="img/clientes/propimex_transaparente.webp" alt="Cliente 13">
+                </div>
+
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="clientes-cta">
+            <h3>¿Quieres ser nuestro próximo cliente?</h3>
+            <p>Protege a tu empresa con productos certificados y respaldo profesional.</p>
+            <a href="#contacto" class="btn-clientes">Solicitar cotización</a>
+        </div>
+
+    </section>
+
+    <section class="sucursales" id="sucursales">
+
+        <h2>Sucursales ATSI</h2>
+        <p class="sucursales-intro">
+            Puedes comprar nuestros productos o solicitar alguna cotización en cualquiera
+            de nuestras sucursales. Todos nuestros asesores podrán ayudarte con cualquier
+            duda que tengas de nuestros productos.
+        </p>
+
+        <div class="sucursales-grid">
+
+            <!-- Cadereyta -->
+            <div class="sucursal-card">
+                <h3>Cadereyta</h3>
+
+                <p class="sucursal-direccion">
+                    José María Morelos #45, Col. Los Llanitos<br>
+                    Cadereyta de Montes, Querétaro. CP 76503
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4427211203">442 721 1203</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 2:00 pm y 3:00 pm – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/7JpwJFrME6CxmAq77" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- Ezequiel Montes -->
+            <div class="sucursal-card">
+                <h3>Ezequiel Montes</h3>
+
+                <p class="sucursal-direccion">
+                    Ignacio Allende #101-B, Col. Centro<br>
+                    Ezequiel Montes, Querétaro. CP 76650
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4422719374">442 271 9374</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/7PCMyuGbssmimVQt5" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- Tequisquiapan -->
+            <div class="sucursal-card">
+                <h3>Tequisquiapan</h3>
+
+                <p class="sucursal-direccion">
+                    Carretera Tequisquiapan – Ezequiel Montes km 21<br>
+                    Col. Adolfo López Mateos, CP 76750
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4411210157">441 121 0157</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 2:00 pm y 3:00 pm – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/CqD9G8amM8DQrxv39" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- San Juan del Río Av. Central -->
+            <div class="sucursal-card">
+                <h3>San Juan del Río · Av. Central</h3>
+
+                <p class="sucursal-direccion">
+                    Av. Paseo Central esq. Otoño #2<br>
+                    Col. Betania, San Juan del Río, Qro. CP 76801
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong>
+                        <a href="tel:4412041651">441 204 1651</a> /
+                        <a href="tel:4422261112">442 226 1112</a>
+                    </li>
+                    <li><strong>Horario:</strong> 8:00 am – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/3bULSjp98u1HzDzC9" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- San Juan del Río Oriente -->
+            <div class="sucursal-card">
+                <h3>San Juan del Río · Oriente</h3>
+
+                <p class="sucursal-direccion">
+                    Avenida México 6, Nuevo San Juan<br>
+                    San Juan del Río, Qro. CP 76806
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4424259933">442 425 9933</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 2:00 pm y 3:00 pm – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/55Gk6XvryG2AyDUr9" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- Aeropuerto -->
+            <div class="sucursal-card">
+                <h3>Aeropuerto</h3>
+
+                <p class="sucursal-direccion">
+                    Servicio CIG Estación Aeropuerto<br>
+                    Carretera Estatal No. 200 Querétaro – Tequisquiapan
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4411009628">441 100 9628</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 2:00 pm y 3:00 pm – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/mvmGR5Lvvbc3SZRk8" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- Industriales -->
+            <div class="sucursal-card">
+                <h3>Industriales</h3>
+
+                <p class="sucursal-direccion">
+                    Plaza Industrias – El Marqués, Qro.<br>
+                    A un costado del parque FINSA y Marqués
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4411074532">441 107 4532</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/Jd1aY6CxKTGYTsnp6" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+            <!-- Parque Industrial Querétaro -->
+            <div class="sucursal-card">
+                <h3>Parque Industrial Querétaro</h3>
+
+                <p class="sucursal-direccion">
+                    Carr. 500, Km 39, Local 15-B <br> Col. Puerto Aguirre 76223, Qro.
+                </p>
+
+                <ul class="sucursal-detalles">
+                    <li><strong>Tel:</strong> <a href="tel:4421072628">442 107 2628</a></li>
+                    <li><strong>Horario:</strong> 8:00 am – 2:00 pm y 3:00 pm – 6:00 pm</li>
+                </ul>
+
+                <div class="sucursal-actions">
+                    <a href="https://maps.app.goo.gl/DV466XMsnJRSJ4Yi9" target="_blank" class="btn-maps">Cómo llegar</a>
+                    <a href="#contacto" class="btn-cotizar">Solicitar cotización</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer-atsi">
+
+        <div class="footer-container">
+
+            <!-- Marca -->
+            <div class="footer-col footer-brand">
+                <img src="img/logo-atsi-white.svg" alt="ATSI Extintores" class="footer-logo">
+                <p>
+                    ATSI es una empresa especializada en seguridad industrial,
+                    protección contra incendios y cumplimiento de Normas Oficiales Mexicanas.
+                </p>
+            </div>
+
+            <!-- Navegación -->
+            <div class="footer-col">
+                <h4>ATSI</h4>
+                <ul>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#normas">Normas y certificaciones</a></li>
+                    <li><a href="#clientes">Clientes</a></li>
+                    <li><a href="#sucursales">Sucursales</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacto -->
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul>
+                    <li>📞 <a href="tel:4427211203">442 721 1203</a></li>
+                    <li>✉️ <a href="mailto:ventas@atsi.com.mx">ventas@atsi.com.mx</a></li>
+                    <li>📍 Querétaro, México</li>
+                </ul>
+            </div>
+
+            <!-- CTA -->
+            <div class="footer-col footer-cta">
+                <h4>¿Necesitas una cotización?</h4>
+                <p>
+                    Nuestro equipo está listo para ayudarte a proteger tu empresa
+                    con soluciones certificadas.
+                </p>
+                <a href="#contacto" class="btn-footer">
+                    Solicitar cotización
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-bottom">
+            <p>
+                © <span id="year"></span> ATSI. Todos los derechos reservados.
+            </p>
+        </div>
+
+
+    </footer>
+
+    <a href="https://wa.me/524411515008?text=Hola%20ATSI,%20me%20gustaría%20recibir%20información"
+        class="whatsapp-float" target="_blank" aria-label="WhatsApp ATSI">
+        <img src="img/icons/whatsapp.svg" alt="WhatsApp">
+    </a>
+
+    <button id="backToTop" class="back-to-top" aria-label="Volver arriba">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path d="M12 5L5 12M12 5L19 12M12 5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+
+
+
+    <script src="js/carousel.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/scroll.js"></script>
+</body>
+
+</html>
